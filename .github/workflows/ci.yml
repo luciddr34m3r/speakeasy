@@ -205,7 +205,7 @@ jobs:
           name: web-dist
           path: web/dist
       - name: Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .lighthouserc.json
           uploadArtifacts: true
